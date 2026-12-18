@@ -1,0 +1,147 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    color: #333;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    width: 100%;
+    max-width: 450px;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+    text-align: center;
+}
+
+h1 {
+    color: #173b70;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #198754;
+    margin: 15px 0;
+}
+
+p {
+    color: #666;
+    margin: 12px 0;
+    line-height: 1.5;
+}
+
+.logo {
+    color: #c52b35;
+    font-size: 30px;
+    font-weight: bold;
+    margin: 25px 0;
+}
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.btn {
+    display: inline-block;
+    width: 100%;
+    padding: 12px;
+    background: #174a8b;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.button-group .btn {
+    width: 130px;
+}
+
+.login-btn {
+    background: #174a8b;
+}
+
+.register-btn {
+    background: #198754;
+}
+
+.logout-btn {
+    background: #dc3545;
+    width: 150px;
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
+
+form {
+    text-align: left;
+    margin-top: 25px;
+}
+
+label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: bold;
+    color: #333;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #174a8b;
+}
+
+.success-card {
+    border-top: 5px solid #198754;
+}
+
+.success-icon {
+    background: #198754;
+    color: white;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+    font-size: 42px;
+    line-height: 65px;
+}
+
+@media (max-width: 480px) {
+    .card {
+        padding: 22px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+}

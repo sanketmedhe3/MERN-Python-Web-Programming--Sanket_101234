@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="card">
+
+            <h1>Student Registration</h1>
+            <p>Create Your Sunbeam Account</p>
+
+            <form id="registerForm">
+
+                <label>Full Name</label>
+                <input type="text" id="fullname"
+                       placeholder="Enter Full Name" required>
+
+                <label>Email ID</label>
+                <input type="email" id="regEmail"
+                       placeholder="Enter Email ID" required>
+
+                <label>Mobile Number</label>
+                <input type="tel" id="mobile"
+                       placeholder="Enter Mobile Number"
+                       pattern="[0-9]{10}" required>
+
+                <label>Password</label>
+                <input type="password" id="regPassword"
+                       placeholder="Enter Password" required>
+
+                <label>Confirm Password</label>
+                <input type="password" id="confirmPassword"
+                       placeholder="Confirm Password" required>
+
+                <button type="submit" class="btn">Register</button>
+
+            </form>
+
+            <p>Already have an account?
+                <a href="login.html">Login Here</a>
+            </p>
+
+            <a href="index.html">Back to Home</a>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

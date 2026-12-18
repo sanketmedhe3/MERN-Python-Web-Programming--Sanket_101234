@@ -1,0 +1,672 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sunbeam Registration Form</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 30px 15px;
+            font-family: Arial, sans-serif;
+            background-color: #f4f6fa;
+            color: #333;
+        }
+
+        .main-container {
+            max-width: 950px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 18px rgba(0,0,0,0.10);
+        }
+
+        /* Header Design */
+
+        .page-header {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 15px;
+        }
+
+        .page-header img {
+            width: 85px;
+            height: auto;
+        }
+
+        .header-text {
+            text-align: left;
+        }
+
+        .page-header h1 {
+            margin: 0;
+            color: #e1050d;
+            font-size: 30px;
+        }
+
+        .tagline-row {
+            display: flex;
+            gap: 7px;
+            margin-top: 5px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .tagline-blue {
+            color: #164b91;
+        }
+
+        .tagline-orange {
+            color: #e58a16;
+        }
+
+        .page-title {
+            text-align: center;
+            font-family: Georgia, serif;
+            color: #222;
+            margin: 25px 0;
+            font-size: 25px;
+        }
+
+        .divider {
+            width: 80px;
+            height: 3px;
+            background: #e1050d;
+            margin: -12px auto 30px;
+        }
+
+        /* Registration Layout */
+
+        .registration-section {
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+            gap: 35px;
+            margin-bottom: 40px;
+        }
+
+        .video-section {
+            width: 48%;
+            margin-top: 35px;
+        }
+
+        .video-section iframe {
+            width: 100%;
+            height: 260px;
+            border: none;
+            border-radius: 8px;
+        }
+
+        .video-section p {
+            color: #666;
+            text-align: center;
+            font-size: 13px;
+        }
+
+        /* Form Design */
+
+        .form-section {
+            width: 48%;
+            background: #fafafa;
+            padding: 22px;
+            border: 1px solid #e3e3e3;
+            border-radius: 8px;
+        }
+
+        .form-section h3 {
+            text-align: center;
+            color: #174a8b;
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 14px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            font-size: 13px;
+            margin-bottom: 7px;
+            color: #333;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        input[type="date"],
+        input[type="file"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 13px;
+            background: white;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #174a8b;
+        }
+
+        .gender-options,
+        .skill-options {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .gender-options label,
+        .skill-options label {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            font-weight: normal;
+            margin: 0;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            width: auto;
+        }
+
+        .button-group {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        input[type="submit"],
+        input[type="reset"] {
+            padding: 10px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            color: white;
+            font-weight: bold;
+        }
+
+        input[type="submit"] {
+            background: #174a8b;
+        }
+
+        input[type="reset"] {
+            background: #dc3545;
+        }
+
+        input[type="submit"]:hover {
+            background: #103463;
+        }
+
+        input[type="reset"]:hover {
+            background: #a71d2a;
+        }
+
+        /* Course Information */
+
+        .course-section {
+            margin-top: 35px;
+        }
+
+        .course-section h2 {
+            text-align: center;
+            color: #174a8b;
+            font-size: 24px;
+            margin-bottom: 8px;
+        }
+
+        .course-description {
+            text-align: center;
+            color: #777;
+            font-size: 14px;
+            margin-bottom: 22px;
+        }
+
+        .course-table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .course-table th {
+            background: #174a8b;
+            color: white;
+            padding: 13px;
+            font-size: 14px;
+        }
+
+        .course-table td {
+            padding: 13px;
+            border: 1px solid #ddd;
+            font-size: 13px;
+        }
+
+        .course-table tr:nth-child(even) {
+            background: #f0f4fa;
+        }
+
+        .course-table tr:hover {
+            background: #e3edfa;
+        }
+
+        .course-name {
+            font-weight: bold;
+            color: #174a8b;
+        }
+
+        /* Footer */
+
+        footer {
+            text-align: center;
+            margin-top: 35px;
+            padding: 15px;
+            background: #174a8b;
+            color: white;
+            border-radius: 6px;
+            font-size: 12px;
+        }
+
+        /* Responsive Design */
+
+        @media (max-width: 700px) {
+
+            .main-container {
+                padding: 18px;
+            }
+
+            .registration-section {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .video-section,
+            .form-section {
+                width: 100%;
+            }
+
+            .video-section {
+                margin-top: 0;
+            }
+
+            .page-header h1 {
+                font-size: 22px;
+            }
+
+            .page-header img {
+                width: 65px;
+            }
+
+            .course-table {
+                font-size: 11px;
+            }
+
+            .course-table th,
+            .course-table td {
+                padding: 8px 4px;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="main-container">
+
+        <!-- SUNBEAM HEADER -->
+
+        <header class="page-header">
+
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSRFwPlx4yUSn4g0NaJQn3ZhEfcaPLd6WSbkeaa6vNwA&s=10"
+                alt="Sunbeam Logo">
+
+            <div class="header-text">
+
+                <h1>SUNBEAM</h1>
+
+                <div class="tagline-row">
+
+                    <span class="tagline-blue">
+                        Exploring New Ideas
+                    </span>
+
+                    <span class="tagline-orange">
+                        Reaching New Heights
+                    </span>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- REGISTRATION TITLE -->
+
+        <h2 class="page-title">
+            Sunbeam Registration Form
+        </h2>
+
+        <div class="divider"></div>
+
+
+        <!-- REGISTRATION SECTION -->
+
+        <section class="registration-section">
+
+            <!-- LEFT SIDE VIDEO -->
+
+            <div class="video-section">
+
+                <iframe
+                    src="https://www.youtube.com/embed/02q9aAVv1NI"
+                    title="Sunbeam Institute Video"
+                    allowfullscreen>
+                </iframe>
+
+                <p>
+                    Sunbeam Institute of Information Technology
+                </p>
+
+            </div>
+
+
+            <!-- RIGHT SIDE FORM -->
+
+            <div class="form-section">
+
+                <h3>Student Registration</h3>
+
+                <form action="#" method="post">
+
+                    <div class="form-group">
+
+                        <label for="name">Name:</label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Enter your full name"
+                            required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="dob">BirthDate:</label>
+
+                        <input
+                            type="date"
+                            id="dob"
+                            name="dob"
+                            required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="email">Email:</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email"
+                            required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="password">Password:</label>
+
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Enter password"
+                            required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="address">Address:</label>
+
+                        <textarea
+                            id="address"
+                            name="address"
+                            rows="3"
+                            placeholder="Enter your address"
+                            required></textarea>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>Gender:</label>
+
+                        <div class="gender-options">
+
+                            <label>
+                                <input type="radio"
+                                       name="gender"
+                                       value="Male"
+                                       required>
+                                Male
+                            </label>
+
+                            <label>
+                                <input type="radio"
+                                       name="gender"
+                                       value="Female">
+                                Female
+                            </label>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="photo">Upload Photo:</label>
+
+                        <input
+                            type="file"
+                            id="photo"
+                            name="photo"
+                            accept="image/*">
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="course">Select your Course:</label>
+
+                        <select id="course" name="course" required>
+
+                            <option value="">Select Course</option>
+
+                            <option value="python">
+                                Python Web Programming
+                            </option>
+
+                            <option value="dac">
+                                PG-DAC
+                            </option>
+
+                            <option value="dmc">
+                                PG-DMC
+                            </option>
+
+                            <option value="dbda">
+                                PG-DBDA
+                            </option>
+
+                            <option value="ditiss">
+                                PG-DITISS
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>Skill Set:</label>
+
+                        <div class="skill-options">
+
+                            <label>
+                                <input type="checkbox"
+                                       name="skill"
+                                       value="Java">
+                                Java
+                            </label>
+
+                            <label>
+                                <input type="checkbox"
+                                       name="skill"
+                                       value="CPP">
+                                CPP
+                            </label>
+
+                            <label>
+                                <input type="checkbox"
+                                       name="skill"
+                                       value="OS">
+                                OS
+                            </label>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="button-group">
+
+                        <input type="submit" value="Register">
+
+                        <input type="reset" value="Clear">
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+        <!-- COURSE INFORMATION SECTION -->
+
+        <section class="course-section">
+
+            <h2>Course Information</h2>
+
+            <p class="course-description">
+                Explore our professional courses and build your career.
+            </p>
+
+
+            <table class="course-table">
+
+                <tr>
+                    <th colspan="4" align="center">
+                        SUNBEAM COURSES
+                    </th>
+                </tr>
+
+                <tr>
+                    <th>Course</th>
+                    <th>Duration</th>
+                    <th>Mode</th>
+                    <th>Category</th>
+                </tr>
+
+                <tr>
+                    <td class="course-name">Python Web Programming</td>
+                    <td>Training Program</td>
+                    <td>Classroom</td>
+                    <td>Programming</td>
+                </tr>
+
+                <tr>
+                    <td class="course-name">PG-DAC</td>
+                    <td>6 Months</td>
+                    <td>Classroom</td>
+                    <td>Advanced Computing</td>
+                </tr>
+
+                <tr>
+                    <td class="course-name">PG-DBDA</td>
+                    <td>6 Months</td>
+                    <td>Classroom</td>
+                    <td>Data Analytics</td>
+                </tr>
+
+                <tr>
+                    <td class="course-name">PG-DMC</td>
+                    <td>6 Months</td>
+                    <td>Classroom</td>
+                    <td>Multimedia</td>
+                </tr>
+
+                <tr>
+                    <td class="course-name">PG-DITISS</td>
+                    <td>6 Months</td>
+                    <td>Classroom</td>
+                    <td>IT Infrastructure</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+
+        <!-- FOOTER -->
+
+        <footer>
+
+            <p style="color: white; margin: 0;">
+                © 2026 Sunbeam Institute | Student Registration Portal
+            </p>
+
+        </footer>
+
+    </div>
+
+</body>
+
+</html>
