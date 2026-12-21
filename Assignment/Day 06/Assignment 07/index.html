@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunbeam Course Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Q1: Heading and Subheading -->
+    <header id="header" class="header">
+        <h1 id="mainHeading" class="main-heading">Sunbeam Course Management System</h1>
+        <h2 id="subHeading" class="sub-heading">Available Courses</h2>
+    </header>
+
+    <!-- Q1: Navigation Bar -->
+    <nav id="navbar" class="navbar">
+        <ul class="nav-list">
+            <li class="nav-item"><a href="#" id="navHome">Home</a></li>
+            <li class="nav-item"><a href="#" id="navCourses">Courses</a></li>
+            <li class="nav-item"><a href="#" id="navModules">Modules</a></li>
+            <li class="nav-item"><a href="#" id="navFaculty">Faculty</a></li>
+            <li class="nav-item"><a href="#" id="navSchedules">Schedules</a></li>
+        </ul>
+    </nav>
+
+    <main id="content" class="content">
+
+        <!-- Q2: Course Information Table -->
+        <table id="courseTable" class="course-table">
+            <thead>
+                <tr id="headerRow" class="table-header">
+                    <th>Course ID</th>
+                    <th>Course Name</th>
+                    <th>Duration</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Q4: common class "course" on all data rows -->
+                <tr id="row1" class="course">
+                    <td>C101</td>
+                    <td>PG-DAC</td>
+                    <td>6 Months</td>
+                    <td class="status active">Active</td>
+                </tr>
+                <tr id="row2" class="course">
+                    <td>C102</td>
+                    <td>PG-DBDA</td>
+                    <td>6 Months</td>
+                    <td class="status active">Active</td>
+                </tr>
+                <tr id="row3" class="course">
+                    <td>C103</td>
+                    <td>PG-DESD</td>
+                    <td>6 Months</td>
+                    <td class="status inactive">Inactive</td>
+                </tr>
+                <tr id="row4" class="course">
+                    <td>C104</td>
+                    <td>Python Web Development</td>
+                    <td>1 Month</td>
+                    <td class="status active">Active</td>
+                </tr>
+                <tr id="row5" class="course">
+                    <td>C105</td>
+                    <td>IoT</td>
+                    <td>1 Month</td>
+                    <td class="status inactive">Inactive</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- Q1: Course Registration Link -->
+        <p class="register-box">
+            <a id="registerLink" class="register-link" href="#">Course Registration</a>
+        </p>
+    </main>
+
+    <!-- Q1: Footer -->
+    <footer id="footer" class="footer">
+        <p>Copyright &copy; Sunbeam Infotech</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
