@@ -1,0 +1,68 @@
+{
+  "info": {
+    "_postman_id": "d9b43d9b-441a-4a1e-be87-c6ceac66239d",
+    "name": "Assignment 12 - Asynchronous Synchronous",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60859536",
+    "_collection_link": "https://go.postman.co/collection/60859536-d9b43d9b-441a-4a1e-be87-c6ceac66239d?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "http://127.0.0.1:8000/courses/sync",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/courses/sync",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "courses",
+            "sync"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Q5 – Asynchronous API",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/courses/async",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "courses",
+            "async"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    }
+  ]
+}
